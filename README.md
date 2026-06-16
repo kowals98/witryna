@@ -1,8 +1,8 @@
 #Praca w zespole
 ## Witryna ćwiczeniowa
-**Grupa**
-- Mateusz Kowalski
-- Mateusz Kowalski, Kacper Kowalczyk, Krzysztof Kubicz, Damian Kaim, Tomasz Gronczewski 
+**Grupa W4I**
+- Kacper Kowalczyk
+- Kacper Kowalczyk, Mateusz Kowalski, Krzysztof Kubicz, Damian Kaim, Tomasz Gronczewski 
 
 
 ## Zasady pracy w repozytorium
